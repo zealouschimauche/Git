@@ -1,0 +1,18 @@
+1.git init
+ This will initialize a new repository in your pdrojec folder(working directory)
+it creates a hidden file
+
+2.git add
+it will add your file to the staging area, you can specify the file or use a period
+(.) to add a file
+
+3.git comit
+this will comit your file to the local repository(i.e file), to comit a file you use "comit message"
+
+4. git status
+it shows you changes to be comitted
+5.git push
+it will push your remote repository(file)to your git hub account
+
+NOTE: my password phrase is"zeal2008"
+ 
